@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "kind": "conformance",
+  "system": "retina-delivery",
+  "payload": {
+    "standard": "eu/pren-18228@2026",
+    "clauses": [
+      {
+        "clause_id": "6.2.1",
+        "title": "Propósito previsto documentado",
+        "cycle_phase": "context",
+        "decision": "covered",
+        "measures": [
+          "intended-purpose-declaration"
+        ],
+        "basis": "Declaración de propósito previsto sellada en froga.yaml (Art. 9 AI Act)."
+      },
+      {
+        "clause_id": "6.3",
+        "title": "Estimación del riesgo",
+        "cycle_phase": "risk_assessment",
+        "decision": "covered",
+        "measures": [
+          "risk-estimation-matrix"
+        ],
+        "basis": "Riesgos estimados con matriz severidad×probabilidad; residuales dentro del apetito."
+      }
+    ]
+  }
+}
